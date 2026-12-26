@@ -1,4 +1,4 @@
-# TS AI Code Editor 🚀
+# AI Code Editor 🚀
 
 > **Next-Generation, Web-Based Multi-Language AI Code Editor** with built-in extension ecosystem, Monaco Editor (VS Code core engine), real-time code execution terminal, and AI Copilot assistant.
 
